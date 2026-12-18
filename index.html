@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CT Caption Review</title><link rel="stylesheet" href="./style.css">
+  <script src="./pages.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header><div class="brand">CT / CAPTION REVIEW</div><span class="tag">Reference-guided ranking</span></header>
+  <main>
+    <section id="welcome" class="welcome">
+      <div class="eyebrow">IMAGE-GROUNDED HUMAN EVALUATION</div>
+      <h1>One lesion.<br>Five descriptions.<br>Your clinical judgment.</h1>
+      <p>Review the original and boxed CT images. Rank descriptions from best to worst for the <strong>marked lesion</strong>, considering location, laterality, appearance, and unsupported claims. Do not reward verbosity alone.</p>
+      <p>Use the reference answer as a guide alongside the images; judge clinical meaning, not exact wording. Use ties when candidates are indistinguishable. Automatic scores remain hidden. This research tool is not for clinical use.</p>
+      <p><strong>Browser-local study:</strong> use Save to keep each ranking, then Export my rankings to download a backup. Your annotator ID is not a password. Use a separate browser profile on shared computers.</p><form id="login"><label for="annotator">Annotator ID <small>(pseudonym, not your name)</small></label><div class="login-row"><input id="annotator" required pattern="[A-Za-z0-9_.-]{1,64}" maxlength="64" autocomplete="off" placeholder="reviewer_01"><button type="submit">Start / resume review</button></div></form>
+    </section>
+    <section id="workspace" hidden>
+      <div class="toolbar"><div><span class="eyebrow" id="reviewer"></span><h1 id="sample-title">Case review</h1></div><div class="progress-wrap"><strong id="progress-text"></strong><progress id="progress" max="20" value="0"></progress><button id="download" class="quiet">Export my rankings</button><button id="import" class="quiet">Import rankings</button><input id="import-file" type="file" accept=".json,application/json" hidden><button id="switch" class="quiet">Switch annotator</button></div></div>
+      <div id="navigation" class="navigation" aria-label="Sample navigation"></div>
+      <div class="review-grid">
+        <section class="image-panel"><div class="section-heading"><h2>Inspect the target</h2><span>Click an image to enlarge</span></div>
+          <div class="image-pair"><figure><button class="image-button" id="raw-button"><img id="raw" alt="Original CT slice without annotations"></button><figcaption>Original CT slice</figcaption></figure><figure><button class="image-button" id="boxed-button"><img id="boxed" alt="CT slice with the target bounding box"></button><figcaption>Target lesion</figcaption></figure></div>
+          <section class="reference-panel" aria-labelledby="reference-heading"><h3 id="reference-heading">Reference answer (GT)</h3><p id="reference-answer"></p><small>Compare clinical meaning, not exact wording.</small></section>
+          <div class="guidance"><h3>What makes a better description?</h3><p>Correct anatomy and side. Visible morphology and density. Specificity supported by this image. No invented findings or diagnoses.</p><p>The box identifies the target, not a diagnosis. Use the full slice for context.</p></div>
+        </section>
+        <section class="ranking-panel"><div class="section-heading"><h2>Rank the descriptions</h2><span>Best at top · worst at bottom</span></div><p class="muted">Drag a card, or use its Up / Down buttons. Mark adjacent candidates as tied if appropriate.</p>
+          <ol id="candidates" aria-label="Candidate descriptions ordered from best to worst"></ol>
+          <label for="notes">Notes <small>(optional)</small></label><textarea id="notes" maxlength="2000" rows="2" placeholder="Ambiguity, unsupported details, or reasons for a tie"></textarea>
+          <div class="save-row"><span id="save-state" aria-live="polite"></span><button id="save">Save ranking &amp; next</button></div>
+        </section>
+      </div>
+    </section>
+    <div id="error" role="alert" hidden></div>
+  </main>
+  <footer>Save stores rankings in this browser only. Export JSON and send it to the study organizer. Clearing browser data or using private browsing can erase progress. Nothing is submitted automatically.</footer>
+  <dialog id="zoom"><button id="close-zoom">Close image</button><img id="zoom-image" alt="Enlarged CT view"></dialog>
+</body>
+</html>

@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "study_id": "103890ac9b69f673feac",
+  "samples": [
+    {
+      "sample_id": "2099b1c36a593fdd",
+      "dataset_name": "ctbench",
+      "reference": "Right middle lobe cavitary lesion.",
+      "images": {
+        "raw": "assets/2099b1c36a593fdd_raw.png",
+        "boxed": "assets/2099b1c36a593fdd_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "2099b1c36a593fdd_0",
+          "text": "A cavitary lesion at the right upper lobe."
+        },
+        {
+          "candidate_id": "2099b1c36a593fdd_1",
+          "text": "Cavitation of a lesion in the lateral portion of the right upper lobe."
+        },
+        {
+          "candidate_id": "2099b1c36a593fdd_2",
+          "text": "A right-sided cavity with somewhat irregular walls."
+        },
+        {
+          "candidate_id": "2099b1c36a593fdd_3",
+          "text": "A cystic cavity within the lateral portion of the right middle lobe."
+        },
+        {
+          "candidate_id": "2099b1c36a593fdd_4",
+          "text": "Late-stage sequelae change in the inferior portion of the right upper lobe containing a cavitary rim."
+        }
+      ]
+    },
+    {
+      "sample_id": "2144366f019af3ce",
+      "dataset_name": "ctbench",
+      "reference": "Hilar adenopathy.",
+      "images": {
+        "raw": "assets/2144366f019af3ce_raw.png",
+        "boxed": "assets/2144366f019af3ce_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "2144366f019af3ce_0",
+          "text": "Right hilar lymph node thought to be microscaric."
+        },
+        {
+          "candidate_id": "2144366f019af3ce_1",
+          "text": "Hilar nodule on the right."
+        },
+        {
+          "candidate_id": "2144366f019af3ce_2",
+          "text": "Prominent right hilar lymph node."
+        },
+        {
+          "candidate_id": "2144366f019af3ce_3",
+          "text": "Lung hilum adenopathy."
+        },
+        {
+          "candidate_id": "2144366f019af3ce_4",
+          "text": "Right hilar node."
+        }
+      ]
+    },
+    {
+      "sample_id": "2e01fe08d76d1fa7",
+      "dataset_name": "omni_single",
+      "reference": "Large mass and further multiple smaller hypodensities throughout the remainder of the liver",
+      "images": {
+        "raw": "assets/2e01fe08d76d1fa7_raw.png",
+        "boxed": "assets/2e01fe08d76d1fa7_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "2e01fe08d76d1fa7_0",
+          "text": "Hypoattenuating hepatic lesion in left lobe."
+        },
+        {
+          "candidate_id": "2e01fe08d76d1fa7_1",
+          "text": "Hypodense lesion in the left lobe of the liver."
+        },
+        {
+          "candidate_id": "2e01fe08d76d1fa7_2",
+          "text": "Heterogeneously hypoattenuating lesion in the left lobe of the liver."
+        },
+        {
+          "candidate_id": "2e01fe08d76d1fa7_3",
+          "text": "Ill-defined low density mass in the left lobe of the liver."
+        },
+        {
+          "candidate_id": "2e01fe08d76d1fa7_4",
+          "text": "Hypodensity in the left hepatic lobe."
+        }
+      ]
+    },
+    {
+      "sample_id": "51887f5922a8d6c7",
+      "dataset_name": "omni_single",
+      "reference": "Large heterogeneous mass with mixed density within (including soft tissue, fat and calcification).Mediastinal shift to patient's right side.",
+      "images": {
+        "raw": "assets/51887f5922a8d6c7_raw.png",
+        "boxed": "assets/51887f5922a8d6c7_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "51887f5922a8d6c7_0",
+          "text": "Left lung mass."
+        },
+        {
+          "candidate_id": "51887f5922a8d6c7_1",
+          "text": "Multilobulated hypervascular mass in the anterior left upper lung."
+        },
+        {
+          "candidate_id": "51887f5922a8d6c7_2",
+          "text": "Large left anterolateral pleural-based mass which partially obfuscates the left hemidiaphragm."
+        },
+        {
+          "candidate_id": "51887f5922a8d6c7_3",
+          "text": "Large left upper lung mass."
+        },
+        {
+          "candidate_id": "51887f5922a8d6c7_4",
+          "text": "Large heterogeneous mass involving the majority of the left lung."
+        }
+      ]
+    },
+    {
+      "sample_id": "574962f6220a2d93",
+      "dataset_name": "ctbench",
+      "reference": "Pre-duodenal lymph node.",
+      "images": {
+        "raw": "assets/574962f6220a2d93_raw.png",
+        "boxed": "assets/574962f6220a2d93_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "574962f6220a2d93_0",
+          "text": "Partially calcified small mesenteric mass."
+        },
+        {
+          "candidate_id": "574962f6220a2d93_1",
+          "text": "Unenlarging mesenteric node in the duodenum."
+        },
+        {
+          "candidate_id": "574962f6220a2d93_2",
+          "text": "Small mesenteric node."
+        },
+        {
+          "candidate_id": "574962f6220a2d93_3",
+          "text": "Mesenteric lymph node."
+        },
+        {
+          "candidate_id": "574962f6220a2d93_4",
+          "text": "Prominent mesenteric node."
+        }
+      ]
+    },
+    {
+      "sample_id": "6bf9a0f11c62ff87",
+      "dataset_name": "omni_single",
+      "reference": "pleural thickening and pleural calcifications in the lower chest",
+      "images": {
+        "raw": "assets/6bf9a0f11c62ff87_raw.png",
+        "boxed": "assets/6bf9a0f11c62ff87_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "6bf9a0f11c62ff87_0",
+          "text": "Ground-glass density along the posterior and adjacent pleura in the right upper lobe."
+        },
+        {
+          "candidate_id": "6bf9a0f11c62ff87_1",
+          "text": "Distal lung parenchymal deficits in the right upper lobe."
+        },
+        {
+          "candidate_id": "6bf9a0f11c62ff87_2",
+          "text": "Right lower lobe pulmonary nodule."
+        },
+        {
+          "candidate_id": "6bf9a0f11c62ff87_3",
+          "text": "High attenuation pleural-based lesion along the right major fissure."
+        },
+        {
+          "candidate_id": "6bf9a0f11c62ff87_4",
+          "text": "Ground-glass opacities in the right lower lobe."
+        }
+      ]
+    },
+    {
+      "sample_id": "6e8dcd6db4c600cb",
+      "dataset_name": "ctbench",
+      "reference": "A low-density lesion involving the posterior right hepatic lobe.",
+      "images": {
+        "raw": "assets/6e8dcd6db4c600cb_raw.png",
+        "boxed": "assets/6e8dcd6db4c600cb_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "6e8dcd6db4c600cb_0",
+          "text": "Hypodense hepatic lesion in right lobe."
+        },
+        {
+          "candidate_id": "6e8dcd6db4c600cb_1",
+          "text": "Right lobe lesion measuring mass-like lesion measuring lesion measuring lesion measuring lesion measuring lesion measuring lesion."
+        },
+        {
+          "candidate_id": "6e8dcd6db4c600cb_2",
+          "text": "A lesion appearing to arise from the right hepatic lobe and extending inferiorly to the right renal fossa."
+        },
+        {
+          "candidate_id": "6e8dcd6db4c600cb_3",
+          "text": "An ill-defined solid-appearing lesion in the right hepatic lobe."
+        },
+        {
+          "candidate_id": "6e8dcd6db4c600cb_4",
+          "text": "A mass inferior right lobe."
+        }
+      ]
+    },
+    {
+      "sample_id": "7242776921797a88",
+      "dataset_name": "omni_single",
+      "reference": "Heterogeneous, oval mass with variable areas of fat density in the lower left abdominal/upper pelvic wall, predominantly within the subcutaneous tissues but with relatively broad contact of the lower rectus abdominis musculature.",
+      "images": {
+        "raw": "assets/7242776921797a88_raw.png",
+        "boxed": "assets/7242776921797a88_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "7242776921797a88_0",
+          "text": "Large mass medial to left anterior abdominal wall concerning for recurrent tumor or never-attenuating lesion."
+        },
+        {
+          "candidate_id": "7242776921797a88_1",
+          "text": "Large left subcutaneous soft tissue mass that crosses the midline."
+        },
+        {
+          "candidate_id": "7242776921797a88_2",
+          "text": "Large left anterior true pelvis soft tissue mass."
+        },
+        {
+          "candidate_id": "7242776921797a88_3",
+          "text": "Left anterior abdominal subcutaneous mass."
+        },
+        {
+          "candidate_id": "7242776921797a88_4",
+          "text": "Soft tissue mass centered in the left medial rectus."
+        }
+      ]
+    },
+    {
+      "sample_id": "73e04578d7b82d56",
+      "dataset_name": "ctbench",
+      "reference": "Cavitary right in the lower lobe nodule.",
+      "images": {
+        "raw": "assets/73e04578d7b82d56_raw.png",
+        "boxed": "assets/73e04578d7b82d56_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "73e04578d7b82d56_0",
+          "text": "A cavity within the inferior portion of the right lower lobe."
+        },
+        {
+          "candidate_id": "73e04578d7b82d56_1",
+          "text": "Pulmonary nodule in the right lower lobe."
+        },
+        {
+          "candidate_id": "73e04578d7b82d56_2",
+          "text": "A partially calcified expansile soft tissue mass centered in the anterior right lower lobe with associated juxtapleural庄镇."
+        },
+        {
+          "candidate_id": "73e04578d7b82d56_3",
+          "text": "An irregular area of high attenuation lung nodule within the right lower lobe."
+        },
+        {
+          "candidate_id": "73e04578d7b82d56_4",
+          "text": "Nodule in the right lower lobe."
+        }
+      ]
+    },
+    {
+      "sample_id": "774434e962c4ddc0",
+      "dataset_name": "omni_single",
+      "reference": "An exophytic hetero enhancing mass with areas of internal necrosis is present at the lower pole of the left kidney without signs of vascular extension.",
+      "images": {
+        "raw": "assets/774434e962c4ddc0_raw.png",
+        "boxed": "assets/774434e962c4ddc0_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "774434e962c4ddc0_0",
+          "text": "Solid minimally enhancing mass in the mid abdomen."
+        },
+        {
+          "candidate_id": "774434e962c4ddc0_1",
+          "text": "Large heterogeneously enhancing left upper quadrant mesenteric mass."
+        },
+        {
+          "candidate_id": "774434e962c4ddc0_2",
+          "text": "Focal mass center in the inferior aspect of the left kidney."
+        },
+        {
+          "candidate_id": "774434e962c4ddc0_3",
+          "text": "Solid mass in the left kidney extending through the retroperitoneum to the left of the aorta."
+        },
+        {
+          "candidate_id": "774434e962c4ddc0_4",
+          "text": "Large mass in the left upper pelvis."
+        }
+      ]
+    },
+    {
+      "sample_id": "8aecdb75aaf26979",
+      "dataset_name": "ctbench",
+      "reference": "Left axillary adenopathy.",
+      "images": {
+        "raw": "assets/8aecdb75aaf26979_raw.png",
+        "boxed": "assets/8aecdb75aaf26979_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "8aecdb75aaf26979_0",
+          "text": "Subcutaneous fat mass or lymph node in the left axilla."
+        },
+        {
+          "candidate_id": "8aecdb75aaf26979_1",
+          "text": "A left axillary node."
+        },
+        {
+          "candidate_id": "8aecdb75aaf26979_2",
+          "text": "Enlarged left axillary node."
+        },
+        {
+          "candidate_id": "8aecdb75aaf26979_3",
+          "text": "Lymphadenopathy within the left axilla."
+        },
+        {
+          "candidate_id": "8aecdb75aaf26979_4",
+          "text": "Left axillary node."
+        }
+      ]
+    },
+    {
+      "sample_id": "91cc077c2bf319ea",
+      "dataset_name": "ctbench",
+      "reference": "Solid nodule in the right middle lobe.",
+      "images": {
+        "raw": "assets/91cc077c2bf319ea_raw.png",
+        "boxed": "assets/91cc077c2bf319ea_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "91cc077c2bf319ea_0",
+          "text": "A solid pulmonary nodule along the anterolateral aspect of the right upper lobe."
+        },
+        {
+          "candidate_id": "91cc077c2bf319ea_1",
+          "text": "A subpleural nodule in the lateral right middle lobe."
+        },
+        {
+          "candidate_id": "91cc077c2bf319ea_2",
+          "text": "A ground-glass opacity in the right upper lobe."
+        },
+        {
+          "candidate_id": "91cc077c2bf319ea_3",
+          "text": "Focal parenchymal nodule in the right upper lobe."
+        },
+        {
+          "candidate_id": "91cc077c2bf319ea_4",
+          "text": "Nodule along the major fissure in the right upper lobe."
+        }
+      ]
+    },
+    {
+      "sample_id": "a822ec7590be8bdb",
+      "dataset_name": "omni_single",
+      "reference": "An exophytic cortically based sizable mass lesion measuring , showing peripheral enhancement and large central non-enhancing (necrotic?) area is seen arising from the mid pole of the left kidney. The mass is highly vascular with hypertrophied left renal artery. Large draining veins are noted in the left perirenal space.",
+      "images": {
+        "raw": "assets/a822ec7590be8bdb_raw.png",
+        "boxed": "assets/a822ec7590be8bdb_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "a822ec7590be8bdb_0",
+          "text": "Left renal solid mass compatible with carcinoma."
+        },
+        {
+          "candidate_id": "a822ec7590be8bdb_1",
+          "text": "Dominant feature encompassing the majority of the left kidney."
+        },
+        {
+          "candidate_id": "a822ec7590be8bdb_2",
+          "text": "Large enhancing mass centered in the inferior aspect of the left kidney."
+        },
+        {
+          "candidate_id": "a822ec7590be8bdb_3",
+          "text": "Highly enhancing mass in the left renal fossa arising from the upper pole."
+        },
+        {
+          "candidate_id": "a822ec7590be8bdb_4",
+          "text": "Kidney solid mass."
+        }
+      ]
+    },
+    {
+      "sample_id": "ae2ab5b61c87d15d",
+      "dataset_name": "omni_single",
+      "reference": "decreased attenuation in the white matter of the cerebral hemispheres posteriorly.",
+      "images": {
+        "raw": "assets/ae2ab5b61c87d15d_raw.png",
+        "boxed": "assets/ae2ab5b61c87d15d_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "ae2ab5b61c87d15d_0",
+          "text": "Diffuse bilateral cerebral low-density."
+        },
+        {
+          "candidate_id": "ae2ab5b61c87d15d_1",
+          "text": "Lobar hemispheric dense or more than normal gray matter in the anterior."
+        },
+        {
+          "candidate_id": "ae2ab5b61c87d15d_2",
+          "text": "Severe diffuse hypodensity within the posterior portion of the left cerebral hemisphere."
+        },
+        {
+          "candidate_id": "ae2ab5b61c87d15d_3",
+          "text": "Reticular pattern in the posterior portion of each cerebral hemisphere."
+        },
+        {
+          "candidate_id": "ae2ab5b61c87d15d_4",
+          "text": "A bilateral symmetric area of cortical low attenuation, consistent with atrophy."
+        }
+      ]
+    },
+    {
+      "sample_id": "c44ef8bee85ef5a6",
+      "dataset_name": "ctbench",
+      "reference": "Right axillary adenopathy.",
+      "images": {
+        "raw": "assets/c44ef8bee85ef5a6_raw.png",
+        "boxed": "assets/c44ef8bee85ef5a6_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "c44ef8bee85ef5a6_0",
+          "text": "Axillary lymphadenopathy."
+        },
+        {
+          "candidate_id": "c44ef8bee85ef5a6_1",
+          "text": "A right pleural based lesion in the subpleural region."
+        },
+        {
+          "candidate_id": "c44ef8bee85ef5a6_2",
+          "text": "Axillary adenopathy on the right."
+        },
+        {
+          "candidate_id": "c44ef8bee85ef5a6_3",
+          "text": "Enlarged node in the right axilla."
+        },
+        {
+          "candidate_id": "c44ef8bee85ef5a6_4",
+          "text": "Enlarged enhancing right axillary adenopathy."
+        }
+      ]
+    },
+    {
+      "sample_id": "c5e8bf4de9147992",
+      "dataset_name": "omni_single",
+      "reference": "There is a partially exophytic mass at the inferior aspect of the pancreas body.",
+      "images": {
+        "raw": "assets/c5e8bf4de9147992_raw.png",
+        "boxed": "assets/c5e8bf4de9147992_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "c5e8bf4de9147992_0",
+          "text": "Necrotic conglomerate of varices in the neck of the pancreas."
+        },
+        {
+          "candidate_id": "c5e8bf4de9147992_1",
+          "text": "Complex lesion between pancreas tail and duodenum."
+        },
+        {
+          "candidate_id": "c5e8bf4de9147992_2",
+          "text": "Abdominopelvic node."
+        },
+        {
+          "candidate_id": "c5e8bf4de9147992_3",
+          "text": "A complex mass along the lesser curvature of the stomach."
+        },
+        {
+          "candidate_id": "c5e8bf4de9147992_4",
+          "text": "Pancreatic head infiltrative mass encasing the superior mesenteric artery and occluding inferior mesenteric vein and portal vein with numerous intra-arterial and intra-venous collateral veins and associated with chronic atrophy of the remainder the pancreas."
+        }
+      ]
+    },
+    {
+      "sample_id": "c7106611cd5bca0e",
+      "dataset_name": "omni_single",
+      "reference": "A well-defined rounded hepatic mass lesion, with calcifications is seen in segment II of the left liver lobe.The lesion shows the characteristic water lily sign.",
+      "images": {
+        "raw": "assets/c7106611cd5bca0e_raw.png",
+        "boxed": "assets/c7106611cd5bca0e_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "c7106611cd5bca0e_0",
+          "text": "Complex, calcified hemangioma of hepatic segment 2."
+        },
+        {
+          "candidate_id": "c7106611cd5bca0e_1",
+          "text": "A head circumference of about nine centimeters and a body mass index of about 20."
+        },
+        {
+          "candidate_id": "c7106611cd5bca0e_2",
+          "text": "High attenuation lesion within the left hepatic lobe."
+        },
+        {
+          "candidate_id": "c7106611cd5bca0e_3",
+          "text": "Expansile lytic component to the left hepatic lobe."
+        },
+        {
+          "candidate_id": "c7106611cd5bca0e_4",
+          "text": "Left hepatic hypodense focal lesion compatible with tumor."
+        }
+      ]
+    },
+    {
+      "sample_id": "eab0820cc1a1b4ce",
+      "dataset_name": "ctbench",
+      "reference": "Large cyst within the lateral upper pole of the right kidney with tiny peripheral calcification.",
+      "images": {
+        "raw": "assets/eab0820cc1a1b4ce_raw.png",
+        "boxed": "assets/eab0820cc1a1b4ce_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "eab0820cc1a1b4ce_0",
+          "text": "Renal cyst in the upper pole of the right kidney."
+        },
+        {
+          "candidate_id": "eab0820cc1a1b4ce_1",
+          "text": "Cyst with rim of calcification within lower pole of the right kidney."
+        },
+        {
+          "candidate_id": "eab0820cc1a1b4ce_2",
+          "text": "Renal cyst on the right."
+        },
+        {
+          "candidate_id": "eab0820cc1a1b4ce_3",
+          "text": "Fluid radiodensity in the right upper pole, compatible with simple renal cyst."
+        },
+        {
+          "candidate_id": "eab0820cc1a1b4ce_4",
+          "text": "Renal cyst in the right lower pole."
+        }
+      ]
+    },
+    {
+      "sample_id": "ec252582081dcff4",
+      "dataset_name": "ctbench",
+      "reference": "Borderline enlarged precarinal lymph node.",
+      "images": {
+        "raw": "assets/ec252582081dcff4_raw.png",
+        "boxed": "assets/ec252582081dcff4_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "ec252582081dcff4_0",
+          "text": "Enlarged precarinal lymph node."
+        },
+        {
+          "candidate_id": "ec252582081dcff4_1",
+          "text": "Prominent mediastinal lymph node within the aortopulmonic window."
+        },
+        {
+          "candidate_id": "ec252582081dcff4_2",
+          "text": "Prominent mediastinal lymph node in subcarinal."
+        },
+        {
+          "candidate_id": "ec252582081dcff4_3",
+          "text": "Pretracheal minimal adenopathy."
+        },
+        {
+          "candidate_id": "ec252582081dcff4_4",
+          "text": "Prominent precarinal lymph node."
+        }
+      ]
+    },
+    {
+      "sample_id": "f6c9440628e095e6",
+      "dataset_name": "omni_single",
+      "reference": "There is an oval mass in the left suprarenal space, which contains macroscopic fat.",
+      "images": {
+        "raw": "assets/f6c9440628e095e6_raw.png",
+        "boxed": "assets/f6c9440628e095e6_boxed.png"
+      },
+      "candidates": [
+        {
+          "candidate_id": "f6c9440628e095e6_0",
+          "text": "Large hypoattenuating mass in the left kidney."
+        },
+        {
+          "candidate_id": "f6c9440628e095e6_1",
+          "text": "Large approximately 6 cm diameter cystic lesion centrally located within the body of the left kidney."
+        },
+        {
+          "candidate_id": "f6c9440628e095e6_2",
+          "text": "A large low-density mass in the left kidney."
+        },
+        {
+          "candidate_id": "f6c9440628e095e6_3",
+          "text": "Complex septations within the superior pole of the left kidney, potentially representing renal cyst."
+        },
+        {
+          "candidate_id": "f6c9440628e095e6_4",
+          "text": "Large left upper pole kidney mass consistent with kidney neoplasm."
+        }
+      ]
+    }
+  ]
+}
